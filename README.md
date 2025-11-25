@@ -1,0 +1,1 @@
+# Qr-scanner-v1.0
